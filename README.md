@@ -1,4 +1,6 @@
-# mdfetch
+<p align="center">
+  <img src="https://raw.githubusercontent.com/stn1slv/md-fetch/main/assets/banner.png" alt="md-fetch: web articles as clean Markdown" width="800">
+</p>
 
 A Python library that extracts article content from web platforms and returns it as clean Markdown.
 
